@@ -1,0 +1,4 @@
+uv sync
+uv run main.py
+uv pip list
+uv add langchain langchain-core langgraph langchain-openai langchain-anthropic python-dotenv
