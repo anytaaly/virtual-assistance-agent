@@ -1,0 +1,19 @@
+[project]
+name = "virtual-assistance-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "anyta.ali", email = "anytarali@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "python-env>=1.0.0",
+]
+
+[project.scripts]
+virtual-assistance-agent = "virtual_assistance_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
